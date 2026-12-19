@@ -12,7 +12,8 @@ except Exception:
     API_URL = os.getenv(
         "FACTORYMIND_API_URL",
         "http://127.0.0.1:8000"
-    ).rstrip("/")MACHINES = ["M-001", "M-002", "M-003"]
+    ).rstrip("/")
+MACHINES = ["M-001", "M-002", "M-003"]
 
 st.set_page_config(
     page_title="FactoryMind AI | Operations Center",
